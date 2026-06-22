@@ -9,7 +9,7 @@ Este modelo resuelve esos problemas críticos de la siguiente manera:Eficiencia 
 
 
 ### 🛠️ Tecnologías utilizadas
-PostgreSQL
+PostgreSQL |
 SQL
 
 ### 🚀 Instrucciones de uso
@@ -18,8 +18,8 @@ Para inicializar y probar el sistema, ejecute los scripts en el orden secuencial
 
 ⚠️ Nota: Asegúrese de estar conectado a su instancia de PostgreSQL antes de comenzar.
 
-Ejecutar schema.sql
-Ejecutar seed.sql
+Ejecutar schema.sql |
+Ejecutar seed.sql |
 Ejecutar report.sql
 
 ## 🏛️ Arquitectura del Modelo (DER)
